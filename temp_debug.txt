@@ -1,9 +1,0 @@
-﻿: false, orderable: false },
-            { data: 'total_qty_sold', name: 'total_qty_sold', searchable: false },
-            { data: 'subtotal', name: 'subtotal', searchable: false },
-        ],
-        fnDrawCallback: function (oSettings) {
-            $('#footer_grouped_subtotal').text(
-                sum_table_col($('#product_sell_grouped_report_table'), 'row_subtotal')
-            );
-         
